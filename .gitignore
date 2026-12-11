@@ -1,0 +1,20 @@
+# Virtual environment
+v-env/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django local database & media uploads
+db.sqlite3
+media/
+
+# Environment variables & IDE files
+.env
+.vscode/
+.idea/
+*.log
